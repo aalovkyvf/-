@@ -154,24 +154,6 @@
 
 ---
 
-## Структура проекта
-
-```text
-kursovaya_davydova_anna/
-│
-├── WinFormsApp1/
-│   ├── Form1.cs
-│   ├── ManagementForm.cs
-│   ├── FormaRedaktirovaniya.cs
-│   ├── ReportsForm.cs
-│   ├── Class1.cs
-│   └── Program.cs
-│
-├── kursovaya_davydova_anna.sln
-└── README.md
-
----
-
 ## Интерфейс приложения
 
 ### Главное меню
@@ -189,3 +171,21 @@ kursovaya_davydova_anna/
 ### Формирование отчетов
 
 ![Отчеты](screenshots/reports.png)
+
+---
+
+## Структура проекта
+
+```text
+kursovaya_davydova_anna/
+│
+├── WinFormsApp1/
+│   ├── Form1.cs
+│   ├── ManagementForm.cs
+│   ├── FormaRedaktirovaniya.cs
+│   ├── ReportsForm.cs
+│   ├── Class1.cs
+│   └── Program.cs
+│
+├── kursovaya_davydova_anna.sln
+└── README.md
