@@ -169,3 +169,23 @@ kursovaya_davydova_anna/
 │
 ├── kursovaya_davydova_anna.sln
 └── README.md
+
+---
+
+## Интерфейс приложения
+
+### Главное меню
+
+![Главное меню](screenshots/main.png)
+
+### Управление данными
+
+![Управление данными](screenshots/management.png)
+
+### Добавление и редактирование
+
+![Добавление и редактирование](screenshots/edit.png)
+
+### Формирование отчетов
+
+![Отчеты](screenshots/reports.png)
